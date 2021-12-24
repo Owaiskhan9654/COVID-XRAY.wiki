@@ -1,0 +1,2 @@
+Welcome to the COVID-XRAY wiki!
+This is a full project to detect Covid 19 diseases through XRAY images. Image segmentation on the effected area of lung has also been added. And still more improvement is required. 
